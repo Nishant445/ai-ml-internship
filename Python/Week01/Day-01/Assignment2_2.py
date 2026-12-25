@@ -4,7 +4,5 @@ Calculate the average mark.
 """
 
 marks = [10, 20, 30, 40, 50, 60]
-sum = 0
-total = 0
-for i in marks:
-    sum = marks[i] + total
+average = sum(marks) / len(marks)
+print(f"Average Marks: {average}")
